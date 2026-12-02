@@ -20,7 +20,6 @@ class MethodArguments:
     mode: str
     random_seed: int
     points_to_evaluate: List[dict]
-    use_surrogates: bool = False
     num_brackets: Optional[int] = 1
     verbose: Optional[bool] = False
     checkpoint_dir: Optional[str] = None
@@ -171,7 +170,6 @@ if __name__ == "__main__":
                     random_seed=0,
                     max_t=max(backend.blackbox.fidelity_values),
                     resource_attr=next(iter(backend.blackbox.fidelity_space.keys())),
-                    use_surrogates=benchmark_name == "lcbench-Fashion-MNIST",
                     points_to_evaluate=points_to_evaluate,
                 )
             )
