@@ -9,7 +9,6 @@ def fcnet_benchmark(dataset_name):
         mode="min",
         blackbox_name="fcnet",
         dataset_name=dataset_name,
-        use_surrogate=True,
         max_num_evaluations=n_full_evals,
     )
 

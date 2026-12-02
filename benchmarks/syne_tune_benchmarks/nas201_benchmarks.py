@@ -8,7 +8,6 @@ def nas201_benchmark(dataset_name):
         elapsed_time_attr="metric_elapsed_time",
         metric="metric_valid_error",
         mode="min",
-        use_surrogate=True,
         blackbox_name="nasbench201",
         dataset_name=dataset_name,
     )
