@@ -11,7 +11,6 @@ def pd1_benchmark(dataset_name: str):
         mode="min",
         blackbox_name='pd1',
         dataset_name=dataset_name,
-        use_surrogate=True,
         surrogate="KNeighborsRegressor",
         surrogate_kwargs={"n_neighbors": 1},
     )

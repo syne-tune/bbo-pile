@@ -115,7 +115,6 @@ def get_searcher(
                 mode="min",
                 random_seed=seed,
                 num_brackets=1,
-                use_surrogates=True,
                 points_to_evaluate=points_to_evaluate,
             )
         )

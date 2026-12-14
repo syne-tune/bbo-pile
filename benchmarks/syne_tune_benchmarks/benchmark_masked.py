@@ -381,7 +381,6 @@ def run(
                     random_seed=seed,
                     num_brackets=1,
                     checkpoint_dir=checkpoint_dir,
-                    use_surrogates=benchmark.use_surrogate,
                     points_to_evaluate=points_to_evaluate,
                 )
             )
